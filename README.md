@@ -4,7 +4,7 @@ Site vitrine fictif créé pour le TP de communication digitale du M2 STAPS. Ouv
 
 ## Formulaire de démonstration
 
-Le [lien destiné aux répondants](https://forms.gle/JDF46JvdQGGfSniB8) est intégré à la section Formulaire de la page Inscription. Vérifier en navigation privée que le questionnaire est accessible et que les réponses fictives remontent dans la feuille privée.
+Le [lien destiné aux répondants](https://docs.google.com/forms/d/e/1FAIpQLSe0TakyA0F4qkzJY2TY_ziVd_VQTj_BAMpQJOxmr4_NLCUAMA/viewform?usp=header) est intégré à la section Formulaire de la page Inscription. Vérifier en navigation privée que le questionnaire est accessible et que les réponses fictives remontent dans la feuille privée.
 
 ## Publication sur GitHub Pages
 
