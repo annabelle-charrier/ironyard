@@ -1,0 +1,26 @@
+.coach-intro { max-width: 44rem; margin-bottom: clamp(1.75rem, 5vw, 3.75rem); }
+.coach-credit { margin-top: 1.5rem; font-size: .9rem; }
+.coach-roster {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.15rem, 3vw, 2.5rem);
+}
+.coach-profile {
+  min-width: 0;
+  border-top: 4px solid var(--accent);
+  border-bottom: 1px solid var(--line);
+  background: var(--tile);
+}
+.coach-profile img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.coach-details { padding: clamp(1rem, 2.5vw, 1.75rem); }
+.coach-details h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); }
+.coach-details dl { margin: 0; padding-top: .8rem; border-top: 1px solid var(--line); }
+.coach-details dt { font-weight: 750; }
+.coach-details dd { margin: 0 0 .55rem; }
+.coach-details dd:last-child { margin-bottom: 0; }
+@media (max-width: 900px) {
+  .coach-roster { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 570px) {
+  .coach-roster { grid-template-columns: 1fr; }
+}
